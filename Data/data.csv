@@ -1,0 +1,6 @@
+Campaign_ID,Channel,Campaign_Type,Spend,Impressions,Clicks,Conversions,Revenue
+CMP_101,Google Ads,Lead Generation,12000,300000,5500,260,52000
+CMP_102,Facebook Ads,Brand Awareness,18000,500000,7000,190,38000
+CMP_103,Email,Sales Promotion,4000,80000,6000,500,75000
+CMP_104,Instagram,Product Launch,15000,350000,4500,210,42000
+CMP_105,YouTube,Retargeting,22000,600000,8000,350,65000
